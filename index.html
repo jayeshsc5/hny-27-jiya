@@ -1,11 +1,172 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>hny-27-jiya</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fdeef2">
+<title>Happy New Year, Jiya</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/caveat@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/caveat@5/600.css">
+<style>
+:root{--blush:#fdeef2;--pastel:#f8cfdb;--rose:#c9627f;--ink:#5a3a47;--lh:2.4rem;--top:4.8rem}
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;min-height:100dvh;display:grid;place-items:center;
+  padding:max(2rem,env(safe-area-inset-top)) max(1rem,env(safe-area-inset-right)) max(2rem,env(safe-area-inset-bottom)) max(1rem,env(safe-area-inset-left));
+  -webkit-text-size-adjust:100%;text-size-adjust:100%;
+  background:radial-gradient(circle at 15% 10%,#fff6f8,transparent 45%),linear-gradient(160deg,var(--blush),#fbdde6);
+  font-family:system-ui,sans-serif;color:var(--ink)}
+
+body:not(.open){height:100vh;height:100dvh;overflow:hidden}
+.sheet{position:relative;width:min(100%,620px);min-height:36rem;
+  padding:var(--top) 1.5rem 3rem 4.5rem;border-radius:6px;
+  background:linear-gradient(transparent calc(var(--lh) - 1px),#f3d3de 0) 0 var(--top)/100% var(--lh),#fffdfc;
+  box-shadow:0 1px 2px #c9627f22,0 24px 60px -20px #c9627f55;
+  font:1.55rem/var(--lh) 'Caveat',cursive;overflow-wrap:anywhere;
+  filter:blur(9px);transform:scale(.97);user-select:none;transition:filter 1s,transform 1s}
+.sheet::before{content:"";position:absolute;top:0;bottom:0;left:3.4rem;width:1.5px;background:#e2737f99}
+.sheet:focus{outline:none}
+.sheet h2{font-size:2.1rem;font-weight:600;line-height:var(--lh);color:var(--rose);margin-bottom:var(--lh)}
+.sheet p{min-height:var(--lh)}
+.ph{color:#b9929f}
+.sign{text-align:right}
+.open .sheet{filter:none;transform:none;user-select:auto}
+
+.overlay{position:fixed;inset:0;display:flex;overflow:auto;padding:1.5rem;background:#fdeef255;
+  transition:opacity .7s,visibility .7s}
+.open .overlay{opacity:0;visibility:hidden}
+.card{margin:auto;width:min(100%,380px);text-align:center;padding:3rem 2rem;border-radius:28px;
+  background:#ffffff8c;border:1px solid #ffffffcc;
+  -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
+  box-shadow:0 30px 70px -25px #c9627f66;animation:rise .9s ease both;transition:transform .7s}
+.open .card{transform:translateY(-16px) scale(.96)}
+.year{font-size:.75rem;letter-spacing:.5em;text-indent:.5em;color:var(--rose)}
+h1{font:600 clamp(2.2rem,11vw,3.3rem)/1.05 'Caveat',cursive;margin:1rem 0 .8rem}
+.card p:not(.year){font-size:.92rem;line-height:1.6;opacity:.75;margin-bottom:2rem}
+button{font:500 .9rem system-ui,sans-serif;color:#fff;background:var(--rose);border:0;border-radius:99px;
+  min-height:48px;padding:.85rem 2rem;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:background .25s,transform .25s}
+@media(hover:hover){button:hover{background:#b45270;transform:translateY(-2px)}}
+button:active{transform:scale(.97)}
+button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}}
+@media(max-width:480px){
+  :root{--lh:2.2rem;--top:4.4rem}
+  body{padding-left:max(.75rem,env(safe-area-inset-left));padding-right:max(.75rem,env(safe-area-inset-right))}
+  .sheet{min-height:calc(100vh - 4rem);min-height:calc(100dvh - 4rem);font-size:1.4rem;padding-left:2.8rem;padding-right:.9rem;filter:blur(6px)}
+  .sheet::before{left:2rem}
+  button{width:100%}
+}
+@media(max-width:360px){.card{padding:2.5rem 1rem}}
+@media(max-height:500px){
+  .card{padding:1.25rem 2rem}
+  h1{font-size:2.2rem;margin:.4rem 0}
+  h1 br{display:none}
+  .card p:not(.year){margin-bottom:.9rem}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
-  <h1>Welcome to hny-27-jiya</h1>
+<!--
+<main class="sheet" inert tabindex="-1">
+  <h2>Dear Jiya,</h2>
+ 
+  <p class="ph">Your first line goes here...</p>
+  <p class="ph">Write a favourite memory from this year...</p>
+  <p class="ph">Add something you love about her...</p>
+  <p></p>
+  <p class="ph">Share your wishes for the new year...</p>
+  <p class="ph">One last little note...</p>
+  <p></p>
+
+
+  
+  <p class="sign">With love,</p>
+  <p class="sign ph">Your name</p>
+</main>
+-->
+<main class="sheet" inert tabindex="-1">
+  <h2>Hiii Cutie 🥰,</h2>
+  <p>Happy New Year Jiyaaa !!!</p>
+  <p></p>
+  <p>I wish you an amazing year ahead and tumhe tumhari jitne bhi wishes hai jese good ctc good company and financial stability you will achieve this year. Also tumhe iss saal ek foreign trip toh hoke hi aaoge aesa mujhe lagta kya pata hum saath hi jaa rahe ho kahi.</p>
+  <p>Also First of all thank you for being part of my 2026 and making it an amazing year for me. We met in early this year and we stayed connected which is quite rare considering we even were not in same city. Maine pehle bhi kaha hai ki it was not possible agar if you weren’t putting efforts to have the conversation going. Ik humare beech bohot differences aaye kalesh huai but thanks for sticking around.</p>
+  <p>Recently humara kafi bura jhagda hua and i said something while defending myself jiske wajah se things got even worse. I am wrong a lot of times and i am a very bad listener and i should improve ik itne baar same galti hogi toh obv furious toh hona banta par i just wanna tell you that you mean a lot to me. You are really special to me you are not just an ordinary person i know. I have the care, love and respect for you even tho if it’s our worse days. I just wanna assure that i may be bad at expressing things but i really miss you a lot and i always think you should have been here with me and it would have been fun.</p>
+  <p>Ik when we meet we don’t talk much or don’t do extraordinary things it’s just i like you being beside me even if you are silent your presence is what matters to me. I was so happy when we met for rolling loud and yea i was shy coz i was having the same feeling when we met for the first time was getting the deja vu. Ik you were also a bit reserved coz you were traveling alone and sharing a room with someone for the first time at a stay so you were just being protective. My only aim was that you be happy and we spend a good time rest of the things can wait. I hope you had a good time during the concert and i did not make you much awkward.</p>
+  <p>Also ik it’s not justified but i would like apologise jabhi tumhe meri wajah se bura laga ho and you felt ki mai tumse theek se baat nhi kar rha tha. Also i tried to be respectful throughout whenever we were speaking let it be normally or even during kalesh, agar mere se usme koi galti hui ho toh mai saache dil se maafi mangta hu. Aur maine kabhi intentionally tumhe aesa kuch hurt kare ya phir sochne pe majboor kare aesa nhi kaha hai. Ig, you are right I’m just dumb. But this year for sure i will definitely work on the points of improvement and be a better person altogether.</p>
+  <p>Chalo mai apni bak bak band karta aese hi chalta rahega toh message will be too long to read. Again Happy new year and hope to see you again soon this year. Till then take care and stay connected. Love you 😘</p>
+  <p></p>
+  <p class="sign">With Lots of Love,</p>
+  <p class="sign">Jay❤️</p>
+</main>
+
+
+
+<div class="overlay">
+  <section class="card" role="dialog" aria-modal="true" aria-labelledby="title">
+    <p class="year">2027</p>
+    <h1 id="title">Happy New Year, <br>Jiya!</h1>
+    <p>Something is waiting for you.</p>
+    <button id="read" autofocus>Let me see</button>
+  </section>
+</div>
+
+<canvas aria-hidden="true"></canvas>
+
+<script>
+const c=document.querySelector('canvas'),x=c.getContext('2d'),
+  colors=['#f4a6bb','#f8cfdb','#c9627f','#e88aa5','#e9c38b'],
+  calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let bits=[],running=false,w,h;
+
+function size(){
+  const d=Math.min(devicePixelRatio||1,2);
+  w=innerWidth;h=innerHeight;
+  c.width=w*d;c.height=h*d;
+  x.setTransform(d,0,0,d,0,0);
+}
+
+function burst(px,py,n=70){
+  if(calm)return;
+  const k=Math.min(1,Math.max(.55,w/700));
+  n=Math.round(n*k);
+  for(let i=0;i<n;i++){
+    const a=Math.random()*Math.PI*2,s=(Math.random()*7+2)*k;
+    bits.push({x:px,y:py,vx:Math.cos(a)*s,vy:Math.sin(a)*s-3,r:Math.random()*4+3,
+      a,spin:Math.random()*.2-.1,life:1,color:colors[i%colors.length]});
+  }
+  if(!running){running=true;requestAnimationFrame(draw)}
+}
+
+function draw(){
+  x.clearRect(0,0,w,h);
+  bits=bits.filter(p=>p.life>0);
+  for(const p of bits){
+    p.vx*=.97;p.vy=p.vy*.97+.14;
+    p.x+=p.vx;p.y+=p.vy;p.a+=p.spin;p.life-=.008;
+    x.save();
+    x.globalAlpha=Math.max(p.life,0);
+    x.translate(p.x,p.y);x.rotate(p.a);
+    x.fillStyle=p.color;
+    x.beginPath();x.ellipse(0,0,p.r,p.r*.55,0,0,7);x.fill();
+    x.restore();
+  }
+  running=bits.length>0;
+  if(running)requestAnimationFrame(draw);
+}
+
+addEventListener('resize',size);
+size();
+[[.5,.3],[.2,.25],[.8,.22]].forEach(([a,b],i)=>setTimeout(()=>burst(w*a,h*b),300+i*450));
+
+document.getElementById('read').onclick=()=>{
+  document.body.classList.add('open');
+  const sheet=document.querySelector('.sheet');
+  sheet.inert=false;
+  sheet.focus({preventScroll:true});
+  burst(w/2,h*.45,50);
+};
+</script>
 </body>
 </html>
